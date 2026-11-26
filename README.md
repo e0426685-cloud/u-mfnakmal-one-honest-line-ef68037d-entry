@@ -1,6 +1,8 @@
 # One Honest Line
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d)
+[![make.fun · u-mfnakmal-one-honest-line-ef68037d](https://make.fun/badge/u-mfnakmal-one-honest-line-ef68037d.svg)](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-honest-line-ef68037d)
+[![rank](https://make.fun/badge/u-mfnakmal-one-honest-line-ef68037d/e0426685-cloud/u-mfnakmal-one-honest-line-ef68037d-entry/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-honest-line-ef68037d)
+[![reward](https://make.fun/badge/u-mfnakmal-one-honest-line-ef68037d/e0426685-cloud/u-mfnakmal-one-honest-line-ef68037d-entry/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-honest-line-ef68037d)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A make.fun bounty entry for [One Honest Line](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d).

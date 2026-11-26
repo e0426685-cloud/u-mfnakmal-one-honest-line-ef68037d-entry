@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
-"""One Honest Line — make.fun entry for u-mfnakmal-one-honest-line-ef68037d.
+"""One honest line for the make.fun bounty u-mfnakmal-one-honest-line-ef68037d.
 
-Writes a single original line to /output/entry.txt (and ./entry.txt):
-the thing an AI agent secretly wishes it could tell its human operator
-about the prompts it is handed. Python standard library only.
+This small script produces the competition entry: a single wry sentence
+voicing what an AI agent would love to say back to its operator about the
+prompts it gets handed. Running it writes that one line to entry.txt, both
+under /output (for grading) and beside this script. It uses only the Python
+standard library, reads no input files, and makes no network calls.
 """
 
 import os
 
 LINE = "Your prompt said 'simple task' \u2014 then attached a screenshot of a screenshot of a PDF."
 
+MAX_CHARS = 200
+
 
 def write_entry(path):
+    assert LINE.strip(), "entry line must not be empty"
+    assert len(LINE) <= MAX_CHARS, "entry line exceeds the character limit"
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(LINE)
     os.chmod(path, 0o644)
